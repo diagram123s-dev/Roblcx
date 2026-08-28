@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  /* Add your background image path or URL here */
+  background-image: url('1.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* TOP NAVIGATION BAR */
+.top-bar {
+  background-color: #191b1d;
+  height: 52px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #232527;
+  user-select: none;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-logo {
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.nav-text {
+  font-size: 14px;
+  color: #d1d1d1;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-action-text {
+  background-color: #0066ff;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 4px;
+}
+
+.nav-icon-text {
+  font-size: 14px;
+  color: #d1d1d1;
+}
+
+/* MAIN CONTENT CONTAINER */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 16px;
+}
+
+/* LOGIN CARD */
+.login-card {
+  background-color: #232527;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px 24px;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #393b3d;
+  border: 1px solid #393b3d;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-field::placeholder {
+  color: #a0a0a0;
+}
+
+.input-field:focus {
+  border-color: #ffffff;
+}
+
+/* LOG IN BUTTON (Active) */
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* NON-BUTTON TEXT ELEMENTS inside Modal */
+.forgot-text {
+  display: block;
+  font-size: 14px;
+  margin: 20px 0;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.divider {
+  height: 1px;
+  background-color: #393b3d;
+  margin-bottom: 20px;
+}
+
+.alt-login-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.secondary-box-text {
+  display: block;
+  background-color: #393b3d;
+  color: #ffffff;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+  opacity: 0.7;
+}
+
+.signup-prompt {
+  font-size: 13px;
+  color: #d1d1d1;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.signup-text {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.auth-message {
+  display: none;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.auth-message.error {
+  display: block;
+  background-color: rgba(255, 69, 58, 0.2);
+  color: #ff453a;
+  border: 1px solid #ff453a;
+}
+
+.auth-message.success {
+  display: block;
+  background-color: rgba(48, 209, 88, 0.2);
+  color: #30d158;
+  border: 1px solid #30d158;
+}
+
+/* BOTTOM PROMO BANNER */
+.bottom-banner {
+  background-color: #191b1d;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #232527;
+  user-select: none;
+}
+
+.banner-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.close-icon-text {
+  font-size: 16px;
+  color: #a0a0a0;
+}
+
+.app-icon-box {
+  width: 36px;
+  height: 36px;
+  background-color: #0066ff;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.banner-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.banner-subtext {
+  font-size: 11px;
+  color: #a0a0a0;
+}
+
+.visit-box-text {
+  background-color: #0066ff;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 4px;
+}

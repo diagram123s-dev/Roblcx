@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login to Roblcx</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar (Header Design) -->
+  <header class="top-bar">
+    <div class="top-bar-left">
+      <span class="nav-logo">ROBLCX</span>
+      <span class="nav-text">Charts</span>
+      <span class="nav-text">Marketplace</span>
+      <span class="nav-text">Create</span>
+      <span class="nav-text">Robus</span>
+    </div>
+    <div class="top-bar-right">
+      <span class="nav-action-text">Sign Up</span>
+      <span class="nav-icon-text">🔍</span>
+    </div>
+  </header>
+
+  <!-- Middle Login Card -->
+  <main class="main-content">
+    <div class="login-card">
+      <h1 class="title">Login to Roblcx</h1>
+
+      <div id="auth-message" class="auth-message"></div>
+
+      <form class="login-form" id="login-form">
+        <input 
+          type="text" 
+          id="email"
+          placeholder="Username/Email/Phone" 
+          class="input-field" 
+          required
+        >
+        <input 
+          type="password" 
+          id="password"
+          placeholder="Password" 
+          class="input-field" 
+          required
+        >
+        <button type="submit" id="login-btn" class="btn btn-login">Log In</button>
+      </form>
+
+      <span class="forgot-text">Forgot Password or Username?</span>
+
+      <div class="divider"></div>
+
+      <div class="alt-login-options">
+        <span class="secondary-box-text">Email Me a One-Time Code</span>
+        <span class="secondary-box-text">Quick Sign-in</span>
+      </div>
+
+      <div class="signup-prompt">
+        <span>Don't have an account?</span>
+        <span class="signup-text">Sign Up</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bottom App Promo Banner (Footer Design) -->
+  <footer class="bottom-banner">
+    <div class="banner-left">
+      <span class="close-icon-text">✕</span>
+      <div class="app-icon-box">R</div>
+      <div class="banner-info">
+        <span class="banner-title">Explore Roblox in our Android app!</span>
+        <span class="banner-subtext">Millions of experiences by people like you</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <span class="visit-box-text">Visit</span>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
